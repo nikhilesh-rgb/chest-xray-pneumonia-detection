@@ -46,3 +46,20 @@ A CNN-based image classification project to detect pneumonia from chest X-ray im
 ## Links
 - [Kaggle Notebook](https://www.kaggle.com/code/nikhileshiyer5/notebookf9e0c43bf4)
 - [Overleaf Report](https://www.overleaf.com/read/qngxtjcnnynb#eef85c)
+
+## How to Run
+
+1. Go to the [Kaggle Notebook](https://www.kaggle.com/code/nikhileshiyer5/notebookf9e0c43bf4)
+2. Click **Copy and Edit** to open your own copy
+3. Make sure the dataset is attached under **Input**
+4. Under **Session options**, enable **GPU T4 x2** accelerator
+5. Click **Run All** to execute all cells
+6. Output figures will be saved to the `output_figures/` folder
+
+### Requirements
+- Python 3
+- TensorFlow 2.19.0
+- Keras
+- scikit-learn
+- matplotlib
+- numpy
